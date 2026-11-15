@@ -24,7 +24,6 @@ Technologies Used
 - MediaRecorder API
 - Web Speech API
 
-Images / Preview
 ![Voice Recorder UI](screenshot.png)
 
 
