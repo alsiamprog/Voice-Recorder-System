@@ -161,7 +161,6 @@
             outline: none;
         }
 
-        /* Hides the link box automatically when empty so the UI stays clean */
         .Link-box:empty {
             display: none;
         }
@@ -277,7 +276,10 @@
 
         <div class="field-group">
             <label>Speech Transcript</label>
-            <textarea id="transcript" placeholder="Recognized speech will appear here..."></textarea>
+            <textarea
+                id="transcript"
+                placeholder="Recognized speech will appear here..."
+            ></textarea>
         </div>
 
         <div class="footer">
@@ -291,5 +293,4 @@
     <script src="script.js"></script>
 
 </body>
-
 </html>
